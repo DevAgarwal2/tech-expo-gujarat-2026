@@ -1,5 +1,7 @@
 # Tech Expo Gujarat 2026 — companies, categories & prices
 
+**Live:** https://is.gd/teg2026
+
 A single-page index of all **151 exhibitors** at Tech Expo Gujarat 2026 (27–29 Nov 2026, Gujarat University Convention Centre, Ahmedabad).
 
 Each row gives:
